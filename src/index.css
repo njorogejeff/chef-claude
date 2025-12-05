@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import "tailwindcss";
+
+@theme {
+  /* Font Family */
+  --font-inter: "Inter", sans-serif;
+
+  /* Colors */
+  --color-chef-coconutWhite: #fafaf8;
+  --color-chef-eastBay: #475467;
+  --color-chef-sharkNight: #141413;
+  --color-chef-slateGray: #6b7280;
+  --color-chef-copperRed: #d17557;
+  --color-chef-lightGray: #d1d5db;
+  --color-chef-softCream: #f0efeb;
+  --color-chef-white: #ffffff;
+}
+
+* {
+  /* outline: 1px solid red; */
+}
